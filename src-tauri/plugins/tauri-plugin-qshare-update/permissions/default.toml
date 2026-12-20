@@ -1,0 +1,18 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = """
+Updating the app from the website: asking what is installed, what the site
+offers, downloading and installing it, and the subscription that checks on
+its own.
+"""
+permissions = [
+  "allow-current",
+  "allow-check",
+  "allow-download",
+  "allow-install",
+  "allow-cancel",
+  "allow-subscribe",
+  "allow-unsubscribe",
+  "allow-subscription",
+]

@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+
+# Environment variables
+*.local
+.env
+.env.local
+.env.*.local
+
+# Tauri/Rust
+/src-tauri/target/
+/src-tauri/WixTools/
+/crates/target/
+
+# Gradle output and the api copy the Tauri CLI drops into every android plugin
+src-tauri/plugins/*/android/build/
+src-tauri/plugins/*/android/.tauri/
+src-tauri/plugins/*/android/.gradle/
+src-tauri/plugins/*/android/local.properties
+
+# Editor directories and files
+.vscode/
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+Thumbs.db
+
+
+material-react/
+CLAUDE.md
+# the private half of the update signing key
+update-key.pem

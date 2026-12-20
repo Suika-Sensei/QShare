@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The manifest and the APK come from the website -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Handing the downloaded file to Android's own installer. The person
+         still confirms it in the system dialog; this only allows asking -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- "A new version is out", for the subscription -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+        <!-- Android reports what came of the install session here -->
+        <receiver
+            android:name="app.qshare.update.InstallReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>

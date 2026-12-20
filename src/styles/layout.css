@@ -1,0 +1,716 @@
+/*
+ * Application Layout Styles
+ * Container structure for bottom navigation
+ */
+
+@import "tailwindcss";
+
+/* Ensure full viewport height for body and root */
+html,
+body,
+#root {
+  /* Without this the webview falls back to its default, which on some
+     systems is a typewriter face: everything looked like code */
+  font-family: "Roboto", "Noto Sans", system-ui, -apple-system, "Segoe UI",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Main app container with bottom navigation */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: var(--md-sys-color-background);
+}
+
+/* Content area - takes remaining space above navigation */
+.content-container {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  /* Padding removed - screens manage their own padding */
+}
+
+/* No scrollbars anywhere; scrolling itself still works */
+* {
+  scrollbar-width: none !important;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Inherited, so it also reaches scrollers inside web components (md-dialog),
+   which the selectors above can't */
+:root {
+  scrollbar-color: transparent transparent;
+}
+
+/* Navigation bar - fixed at bottom */
+md-navigation-bar {
+  flex-shrink: 0;
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+/* Home Screen Styles */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 24px;
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.home-description {
+  font-size: 16px;
+  color: var(--md-sys-color-on-surface-variant);
+  margin: 0;
+}
+
+.qr-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+  background-color: var(--md-sys-color-surface-container);
+  border-radius: 16px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+/* Form controls do not inherit the font on their own */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* Fix icon alignment in Material Web Components buttons */
+md-filled-button [slot="icon"],
+md-outlined-button [slot="icon"],
+md-text-button [slot="icon"],
+md-elevated-button [slot="icon"],
+md-filled-tonal-button [slot="icon"] {
+  vertical-align: middle;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Staggered appearance of items in the "more networks" popup */
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.6);
+  }
+}
+
+/* Checkmark bouncing in when a network gets selected */
+@keyframes badge-pop {
+  from {
+    transform: scale(0);
+  }
+}
+
+/* Waves around the NFC icon */
+@keyframes nfc-wave {
+  from {
+    transform: scale(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+/* The share card of one link builds itself up piece by piece. Every keyframe
+   only describes the start, so the finished card needs no extra styles */
+@keyframes card-backdrop-zoom {
+  from {
+    transform: scale(1.8) rotate(-8deg);
+    opacity: 0;
+  }
+}
+
+@keyframes card-badge-in {
+  from {
+    transform: scale(0) rotate(-200deg);
+  }
+}
+
+@keyframes card-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+@keyframes card-qr-reveal {
+  from {
+    clip-path: circle(0% at 50% 50%);
+    transform: scale(0.82) rotate(-6deg);
+  }
+  to {
+    clip-path: circle(75% at 50% 50%);
+  }
+}
+
+/* Waves spreading from the badge */
+/* a wrong PIN on the lock screen */
+@keyframes shake {
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+
+@keyframes card-ring {
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  15% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+
+
+/* Entrance of things that scroll into view, see hooks/reveal.ts */
+[data-reveal]:not([data-revealed]) {
+  opacity: 0;
+}
+
+/* "backwards" leaves no styles behind, so pressing effects keep working */
+[data-reveal][data-revealed] {
+  animation: reveal-in 520ms cubic-bezier(0.2, 0, 0, 1.3) backwards;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px) scale(0.86) rotate(-2deg);
+  }
+}
+
+/* A tab of the bottom bar opening */
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+@keyframes nav-icon-in {
+  0% {
+    transform: scale(0.6) rotate(-25deg);
+  }
+  60% {
+    transform: scale(1.25) rotate(8deg);
+  }
+}
+
+@keyframes fab-in {
+  from {
+    transform: scale(0) rotate(-180deg);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* "Copied" and the like, see hooks/toast.ts */
+.toast {
+  position: fixed;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 96px);
+  left: 50%;
+  translate: -50% 0;
+  z-index: 200000;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  font-size: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: toast 1.8s cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes toast {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.9);
+  }
+  12%,
+  85% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* The grip hints that the panel can be pulled */
+@keyframes grip-nudge {
+  0%,
+  70%,
+  100% {
+    transform: translateY(0);
+  }
+  78% {
+    transform: translateY(-5px);
+  }
+  86% {
+    transform: translateY(1px);
+  }
+  92% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Tiny sparks around a star that has just pinned something */
+@keyframes spark {
+  from {
+    opacity: 1;
+    transform: rotate(var(--angle)) translateY(-12px) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(-28px) scale(0.2);
+  }
+}
+
+/* Business card dropped on a table: falls, lands on its edge, bounces and
+   settles. Used by the receiver page (web/Receiver.tsx) */
+@keyframes bcard-drop {
+  0% {
+    transform: perspective(1100px) translateY(-115vh) rotateX(55deg)
+      rotateZ(-16deg);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  44% {
+    transform: perspective(1100px) translateY(0) rotateX(-10deg) rotateZ(5deg);
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+  }
+  58% {
+    transform: perspective(1100px) translateY(-7%) rotateX(6deg) rotateZ(-3deg);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  72% {
+    transform: perspective(1100px) translateY(0) rotateX(-3deg) rotateZ(1.6deg);
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+  }
+  86% {
+    transform: perspective(1100px) translateY(-1.5%) rotateX(1deg)
+      rotateZ(-0.6deg);
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+  }
+  100% {
+    transform: perspective(1100px) translateY(0) rotateX(0) rotateZ(0);
+  }
+}
+
+/* The shadow on the table: soft and wide while the card is high */
+@keyframes bcard-shadow {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  44% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  58% {
+    opacity: 0.55;
+    transform: scale(0.86);
+  }
+  72% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* One light pass over the card once it has landed */
+@keyframes bcard-shine {
+  from {
+    transform: translateX(-130%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(260%) skewX(-18deg);
+  }
+}
+
+/* Big screen details: the header comes down, side parts slide in, the card
+   hovers a little and soft light drifts behind it */
+@keyframes header-in {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-56px);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(56px);
+  }
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes blob-drift {
+  50% {
+    transform: translate(34px, -26px) scale(1.14);
+  }
+}
+
+/* The onboarding carousel: a slide feels like a camera pushing past the
+   previous one and settling on the next */
+@keyframes onboarding-enter-from-right {
+  from {
+    opacity: 0;
+    transform: translateX(88px) scale(0.72) rotate(4deg);
+    filter: blur(10px);
+  }
+}
+@keyframes onboarding-enter-from-left {
+  from {
+    opacity: 0;
+    transform: translateX(-88px) scale(0.72) rotate(-4deg);
+    filter: blur(10px);
+  }
+}
+@keyframes onboarding-exit-to-left {
+  to {
+    opacity: 0;
+    transform: translateX(-88px) scale(0.72) rotate(-4deg);
+    filter: blur(10px);
+  }
+}
+@keyframes onboarding-exit-to-right {
+  to {
+    opacity: 0;
+    transform: translateX(88px) scale(0.72) rotate(4deg);
+    filter: blur(10px);
+  }
+}
+
+/* Each part of a slide arrives just after the one above it */
+@keyframes onboarding-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@keyframes slow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* A code drifting down into the viewfinder, over and over */
+@keyframes qr-drift {
+  0% {
+    opacity: 0;
+    transform: translateY(-34px) scale(0.78);
+  }
+  25%,
+  60% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(22px) scale(1.06);
+  }
+}
+
+/* A contact landing on top of the saved ones */
+@keyframes row-land {
+  0%,
+  6% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.96);
+  }
+  20%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.96);
+  }
+}
+
+/* The scan-tab slide: a line sweeping inside the viewfinder, as if reading */
+@keyframes scan-line {
+  0%,
+  100% {
+    transform: translateY(-46%);
+    opacity: 0;
+  }
+  10%,
+  90% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(46%);
+  }
+}
+
+@keyframes avatar-glow {
+  0% {
+    box-shadow: 0 0 0 0
+      color-mix(in srgb, var(--md-sys-color-primary) 55%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 16px transparent;
+  }
+}
+
+/* Ticket notches cut out of the card itself, so they are really transparent
+   and show whatever is behind. --cut-y: distance of the tear line from the
+   bottom; --cut-x: where the extra notch on the top edge sits */
+.ticket-cut {
+  --cut-r: 12px;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+  mask-image:
+    radial-gradient(
+      circle at 0 calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at 100% calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    );
+  -webkit-mask-image:
+    radial-gradient(
+      circle at 0 calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at 100% calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    );
+}
+
+.ticket-cut-top {
+  mask-image:
+    radial-gradient(
+      circle at 0 calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at 100% calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at var(--cut-x, 50%) 0,
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    );
+  -webkit-mask-image:
+    radial-gradient(
+      circle at 0 calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at 100% calc(100% - var(--cut-y, 50px)),
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    ),
+    radial-gradient(
+      circle at var(--cut-x, 50%) 0,
+      #0000 var(--cut-r),
+      #000 calc(var(--cut-r) + 0.6px)
+    );
+}
+
+/* The phone's own scanner draws the camera behind the page. ScanScreen cuts a
+   hole for it in #root (hooks/useCameraHole.ts), so only #root paints */
+html:has(body.native-scan),
+body.native-scan {
+  background: transparent !important;
+}
+
+body.native-scan #root {
+  background: var(--glass-base, var(--md-sys-color-background));
+}
+
+body.native-scan::before,
+body.native-scan::after {
+  display: none;
+}
+
+/* The tour slide: the pill under the bottom bar visiting each tab in turn */
+@keyframes nav-hop {
+  0%,
+  16% {
+    transform: translateX(0);
+  }
+  25%,
+  41% {
+    transform: translateX(58px);
+  }
+  50%,
+  66% {
+    transform: translateX(116px);
+  }
+  75%,
+  91% {
+    transform: translateX(174px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* The first-network slide: a network dropping into the list */
+@keyframes net-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.9);
+  }
+  16% {
+    opacity: 1;
+    transform: translateY(0) scale(1.06);
+  }
+  24%,
+  88% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.9);
+  }
+}
+
+/* The + button asking to be pressed */
+@keyframes fab-call {
+  0%,
+  70%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 transparent;
+  }
+  12% {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 0
+      color-mix(in srgb, var(--md-sys-color-primary) 55%, transparent);
+  }
+  40% {
+    transform: scale(1);
+    box-shadow: 0 0 0 18px transparent;
+  }
+}
+
+/* The network just added, landing on top of the welcome slide's list */
+@keyframes net-land {
+  0% {
+    opacity: 0;
+    transform: translateY(-22px) scale(0.9);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* The scanner beam on the onboarding slide about shop cards */
+@keyframes beam-sweep {
+  0%,
+  10% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  70% {
+    transform: translateX(170px);
+    opacity: 0.6;
+  }
+  80%,
+  100% {
+    transform: translateX(170px);
+    opacity: 0;
+  }
+}

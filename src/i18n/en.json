@@ -1,0 +1,353 @@
+{
+  "nav": {
+    "home": "Home",
+    "networks": "My Networks",
+    "settings": "Settings",
+    "account": "Account",
+    "contacts": "Contacts"
+  },
+  "home": {
+    "share": "Share",
+    "scan": "Scan",
+    "pinned": "Pinned"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "delete": "Delete",
+    "done": "Done",
+    "copied": "Copied",
+    "next": "Next"
+  },
+  "share": {
+    "empty": "Nothing switched on yet",
+    "openFullscreen": "Show QR code full screen",
+    "closeFullscreen": "Close full screen QR code",
+    "showQr": "Show QR code",
+    "more": "More networks",
+    "copyAll": "All data",
+    "selectAll": "Select all",
+    "savePng": "Save the card as a PNG",
+    "holdTogether": "Hold the phones against each other",
+    "lookingAround": "Looking for phones nearby…",
+    "handedOver": "Card handed over",
+    "starting": "Starting…",
+    "someonesPhone": "Somebody's phone",
+    "nfcUnsupported": "This phone cannot hand the card over by NFC",
+    "nfcOff": "Switch NFC on in the phone's settings",
+    "bleUnsupported": "This phone has no Bluetooth LE",
+    "bleOff": "Switch Bluetooth on",
+    "bleNotAllowed": "Nearby devices permission is needed",
+    "tooBig": "Too many networks",
+    "tooBigHint": "One code cannot hold them all. Switch some off in “My Networks”",
+    "emptyHint": "Switch networks on in “My Networks” and they appear in the code right away"
+  },
+  "scan": {
+    "open": "Open",
+    "openFailed": "Could not open it",
+    "title": "Scan QR Code",
+    "hint": "Point your camera at a QR code to scan it",
+    "again": "Scan Again",
+    "contacts": "Contacts",
+    "result": "Scan Result",
+    "copy": "Copy",
+    "notProvided": "Not provided",
+    "unknownNetwork": "Unknown network",
+    "permissionDenied": "Camera permission denied (status: {{status}})",
+    "cameraFailed": "Failed to start camera",
+    "newer": "This code was made by a newer QShare version. Update the app to read it.",
+    "partial": "Some contacts need a newer app version. Update QShare."
+  },
+  "networks": {
+    "enableAll": "Turn all on",
+    "disableAll": "Turn all off",
+    "title": "My Networks",
+    "empty": "Tap + to add a social network",
+    "notSpecified": "Not specified",
+    "add": "Add a network",
+    "search": "Search networks",
+    "noneFound": "No networks found",
+    "pinned": "Pinned",
+    "pin": "Pin to top",
+    "unpin": "Unpin",
+    "showQr": "Show QR code of this link"
+  },
+  "editor": {
+    "chooseCover": "Choose cover",
+    "changeCover": "Change cover",
+    "removeCover": "Remove cover",
+    "badImage": "Could not read this image",
+    "name": "Name",
+    "value": "Value",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteText": "This social network will be removed from your list. You can add it again later.",
+    "ssid": "Network name (SSID)",
+    "wifiSecured": "Password",
+    "wifiOpen": "Open",
+    "reveal": "Show",
+    "hide": "Hide"
+  },
+  "values": {
+    "number": "Phone number",
+    "username": "Username",
+    "@username": "@username",
+    "channel": "Channel",
+    "@channel": "@channel",
+    "mail": "Email address",
+    "username|number": "Username or phone number",
+    "wallet": "Wallet address",
+    "link": "Link",
+    "card": "Card number",
+    "wifi": "Wi-Fi network",
+    "secret": "Password",
+    "text": "Text"
+  },
+  "categories": {
+    "contacts": "Contacts",
+    "messengers": "Messengers",
+    "social": "Social networks",
+    "video": "Video & streaming",
+    "music": "Music & playlists",
+    "gaming": "Gaming",
+    "work": "Work & creativity",
+    "shops": "Shops & loyalty",
+    "payments": "Payments & support",
+    "crypto": "Crypto",
+    "learning": "Learning & hobbies",
+    "utility": "Codes & passwords"
+  },
+  "network": {
+    "number": "Phone Number",
+    "email": "Email",
+    "website": "Website / Link",
+    "youtubeplaylist": "YouTube Playlist",
+    "spotifyplaylist": "Spotify Playlist",
+    "soundcloudplaylist": "SoundCloud Playlist",
+    "monobank": "monobank Jar",
+    "shopcard": "Shop card",
+    "telegramchannel": "Telegram channel",
+    "discordserver": "Discord server",
+    "wifi": "Wi-Fi",
+    "password": "Password",
+    "note": "Text"
+  },
+  "settings": {
+    "tagline": "Share your social media contacts through QR codes.",
+    "version": "Version {{version}}",
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "github": "View on GitHub",
+    "githubHint": "Source code of the app",
+    "clear": "Clear data",
+    "clearHint": "Remove all your contacts",
+    "clearTitle": "Clear data?",
+    "clearText": "All your contacts will be removed.",
+    "clearConfirm": "Clear",
+    "random": "Fill with random data",
+    "debugOnly": "Debug builds only",
+    "appearance": "Appearance",
+    "appearanceHint": "Colour and style of the app",
+    "style": {
+      "material": "Material",
+      "glass": "Liquid Glass"
+    },
+    "accent": {
+      "purple": "Purple",
+      "blue": "Blue",
+      "teal": "Teal",
+      "green": "Green",
+      "orange": "Orange",
+      "rose": "Rose"
+    },
+    "guide": "How to use QShare",
+    "guideHint": "Show the welcome screens again",
+    "tile": "Quick Settings tile",
+    "tileHint": "Open QShare with one tap from the shade",
+    "build": "build {{build}}"
+  },
+  "receiver": {
+    "title": "Shared contacts",
+    "newer": "This link was made by a newer QShare version. Open it in the latest app.",
+    "empty": "This link is damaged or incomplete."
+  },
+  "account": {
+    "title": "Account",
+    "hint": "This is what people see on your card. Saved automatically.",
+    "name": "Name",
+    "namePh": "Alex Morgan",
+    "age": "Age",
+    "agePh": "28",
+    "role": "Job title",
+    "rolePh": "UX designer",
+    "company": "Company",
+    "companyPh": "Studio Space",
+    "city": "City",
+    "cityPh": "London",
+    "about": "About",
+    "aboutPh": "A few words about you…",
+    "photo": "Change photo",
+    "addPhoto": "Add photo",
+    "removePhoto": "Remove photo",
+    "yearsOld": "{{count}} y/o",
+    "noName": "Your name",
+    "edit": "Edit",
+    "fill": "Tell about yourself",
+    "fillHint": "A photo, a name and a few words bring the card to life.",
+    "banner": "Change banner",
+    "addBanner": "Add banner",
+    "removeBanner": "Remove banner",
+    "preview": "Preview",
+    "editText": "Edit",
+    "markdownHint": "Markdown is supported",
+    "personal": "Personal",
+    "work": "Work",
+    "livePreview": "How others see you"
+  },
+  "profiles": {
+    "personal": "Personal",
+    "payment": "Payment",
+    "add": "Add profile",
+    "new": "New profile",
+    "newProfile": "Empty profile",
+    "newProfileHint": "Its own networks and account data",
+    "paymentHint": "Payment networks, the code opens at once",
+    "edit": "Profile",
+    "delete": "Delete",
+    "done": "Done",
+    "sure": "Delete profile?",
+    "lastOne": "This is the only profile, it cannot be deleted"
+  },
+  "pinned": {
+    "title": "Pinned contacts",
+    "hint": "A separate QR for each one",
+    "empty": "Nothing here yet",
+    "emptyHint": "Pin a contact in \"My networks\" (the pin) and its QR will be here"
+  },
+  "history": {
+    "title": "History",
+    "empty": "Scanned QR codes will appear here",
+    "clear": "Clear history",
+    "clearTitle": "Clear history?",
+    "clearText": "All scanned codes will be deleted.",
+    "note": "Note: where you met"
+  },
+  "contacts": {
+    "search": "Search contacts",
+    "save": "Save contact",
+    "share": "Share",
+    "saved": "Saved",
+    "toPhone": "To phone book",
+    "empty": "No contacts yet",
+    "emptyHint": "Scan somebody's code and tap “Save contact”",
+    "remove": "Delete contact",
+    "removeTitle": "Delete this contact?",
+    "removeText": "It will be gone from this app.",
+    "addTag": "Label",
+    "exportAll": "Export all",
+    "exported": "{{count}} contacts exported",
+    "byRecent": "Recent",
+    "byName": "By name",
+    "noneFound": "Nobody found"
+  },
+  "lock": {
+    "title": "App lock",
+    "onHint": "On",
+    "offHint": "Off",
+    "change": "Change PIN",
+    "changeHint": "Set a new PIN",
+    "offTitle": "Turn the lock off?",
+    "offText": "Your data stays, just no longer encrypted.",
+    "offConfirm": "Turn off",
+    "newPin": "Choose a PIN",
+    "confirmPin": "Repeat the PIN",
+    "confirm": "Turn on",
+    "mismatch": "The PINs don't match",
+    "enterPin": "Enter your PIN",
+    "wrong": "Wrong PIN",
+    "biometric": "Fingerprint / face unlock"
+  },
+  "backup": {
+    "export": "Export data",
+    "exportHint": "Everything into one file",
+    "import": "Import data",
+    "importHint": "From an exported file",
+    "replaceTitle": "Replace your data?",
+    "replaceText": "What is in the app now will be replaced by the file.",
+    "replace": "Replace",
+    "failed": "That did not work"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "start": "Get started",
+    "welcome": {
+      "title": "Welcome to QShare",
+      "text": "One QR code instead of typing out numbers and usernames. Everything you share lives right here."
+    },
+    "language": {
+      "title": "Pick a language",
+      "text": "You can change it anytime in Settings."
+    },
+    "theme": {
+      "title": "Make it yours",
+      "text": "Light or dark, and an accent colour - just for you."
+    },
+    "tour": {
+      "title": "Four tabs at the bottom",
+      "text": "Home — your QR and pinned networks. Contacts — everyone you saved. Account — your profile and networks. Settings — language, theme, protection."
+    },
+    "account": {
+      "title": "Set up your profile",
+      "text": "On the “Account” tab, add your name, photo and networks - they'll all go into your QR code."
+    },
+    "network": {
+      "title": "Add your first network",
+      "text": "On the Account tab, under My networks, press “+” at the bottom right, pick a network from the list and type your handle — it goes into your QR code straight away.",
+      "hint": "Add at least one network to carry on.",
+      "done": "Nice — your QR code works now."
+    },
+    "share": {
+      "title": "Show your QR",
+      "text": "The “Share” tab always has your current code. Let someone scan it, that's it."
+    },
+    "scan": {
+      "title": "Scan someone else's",
+      "text": "The “Scan” tab is right next to it. Point the camera at a code and the contact saves itself."
+    },
+    "contacts": {
+      "title": "Contacts save themselves",
+      "text": "Every code you scan shows up here, on the “Contacts” tab below."
+    },
+    "security": {
+      "title": "Lock the app",
+      "text": "A PIN code, plus a fingerprint where the phone has one, so your contacts stay yours.",
+      "hint": "Optional. Set it up anytime later in Settings.",
+      "setPin": "Set a PIN code"
+    },
+    "shops": {
+      "title": "Shop cards",
+      "text": "Add a Kaufland, REWE or Lidl card and the app shows the barcode for the till. These stay with you: they never go into the code you share."
+    }
+  },
+  "update": {
+    "title": "Updates",
+    "checkHint": "Check whether a new version is out",
+    "checking": "Checking…",
+    "upToDate": "You have the newest version",
+    "unreachable": "The site did not answer, or the signature did not match",
+    "found": "Version {{version}} is available",
+    "download": "Download",
+    "install": "Install",
+    "downloadFailed": "Could not download it",
+    "installFailed": "Could not install it",
+    "installCancelled": "Install cancelled",
+    "allowInstall": "Allow installing apps in the system settings, then press again",
+    "subscribe": "Tell me about updates",
+    "subscribeOn": "Checking in the background twice a day",
+    "subscribeOff": "Off",
+    "notifyTitle": "QShare {version} is out",
+    "notifyText": "Open the app to install it"
+  }
+}

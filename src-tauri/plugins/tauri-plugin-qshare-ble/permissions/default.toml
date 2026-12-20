@@ -1,0 +1,13 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Showing the card over Bluetooth and finding the phones nearby that are showing theirs."
+permissions = [
+  "allow-status",
+  "allow-request-permissions",
+  "allow-advertise",
+  "allow-stop-advertising",
+  "allow-scan",
+  "allow-stop-scan",
+  "allow-fetch",
+]

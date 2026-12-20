@@ -1,0 +1,353 @@
+{
+  "nav": {
+    "home": "Start",
+    "networks": "Meine Netze",
+    "settings": "Einstellungen",
+    "account": "Konto",
+    "contacts": "Kontakte"
+  },
+  "home": {
+    "share": "Teilen",
+    "scan": "Scannen",
+    "pinned": "Angeheftet"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "done": "Fertig",
+    "copied": "Kopiert",
+    "next": "Weiter"
+  },
+  "share": {
+    "empty": "Noch nichts aktiviert",
+    "openFullscreen": "QR-Code im Vollbild zeigen",
+    "closeFullscreen": "Vollbild schließen",
+    "showQr": "QR-Code zeigen",
+    "more": "Weitere Netzwerke",
+    "copyAll": "Alle Daten",
+    "selectAll": "Alle auswählen",
+    "savePng": "Karte als PNG speichern",
+    "holdTogether": "Haltet die Handys aneinander",
+    "lookingAround": "Suche Handys in der Nähe…",
+    "handedOver": "Karte übergeben",
+    "starting": "Wird gestartet…",
+    "someonesPhone": "Fremdes Handy",
+    "nfcUnsupported": "Dieses Handy kann die Karte nicht per NFC übergeben",
+    "nfcOff": "NFC in den Einstellungen einschalten",
+    "bleUnsupported": "Dieses Handy hat kein Bluetooth LE",
+    "bleOff": "Bluetooth einschalten",
+    "bleNotAllowed": "Berechtigung für Geräte in der Nähe nötig",
+    "tooBig": "Zu viele Netzwerke",
+    "tooBigHint": "Ein Code fasst nicht alle. Schalte einige in „Meine Netzwerke“ ab",
+    "emptyHint": "Aktiviere Netzwerke in „Meine Netzwerke“ – sie erscheinen sofort im Code"
+  },
+  "scan": {
+    "open": "Öffnen",
+    "openFailed": "Konnte nicht geöffnet werden",
+    "title": "QR-Code scannen",
+    "hint": "Richte die Kamera auf einen QR-Code",
+    "again": "Erneut scannen",
+    "contacts": "Kontakte",
+    "result": "Scan-Ergebnis",
+    "copy": "Kopieren",
+    "notProvided": "Nicht angegeben",
+    "unknownNetwork": "Unbekanntes Netzwerk",
+    "permissionDenied": "Kein Kamerazugriff (Status: {{status}})",
+    "cameraFailed": "Kamera konnte nicht gestartet werden",
+    "newer": "Dieser Code stammt aus einer neueren QShare-Version. Aktualisiere die App, um ihn zu lesen.",
+    "partial": "Einige Kontakte brauchen eine neuere Version. Aktualisiere QShare."
+  },
+  "networks": {
+    "enableAll": "Alle einschalten",
+    "disableAll": "Alle ausschalten",
+    "title": "Meine Netze",
+    "empty": "Tippe auf +, um ein Netzwerk hinzuzufügen",
+    "notSpecified": "Nicht angegeben",
+    "add": "Netzwerk hinzufügen",
+    "search": "Netzwerke suchen",
+    "noneFound": "Keine Netzwerke gefunden",
+    "pinned": "Angeheftet",
+    "pin": "Oben anheften",
+    "unpin": "Lösen",
+    "showQr": "QR-Code für diesen Link zeigen"
+  },
+  "editor": {
+    "chooseCover": "Cover wählen",
+    "changeCover": "Cover ändern",
+    "removeCover": "Cover entfernen",
+    "badImage": "Bild konnte nicht gelesen werden",
+    "name": "Name",
+    "value": "Wert",
+    "deleteTitle": "{{name}} löschen?",
+    "deleteText": "Dieses Netzwerk wird aus deiner Liste entfernt. Du kannst es später wieder hinzufügen.",
+    "ssid": "Netzname (SSID)",
+    "wifiSecured": "Mit Passwort",
+    "wifiOpen": "Offen",
+    "reveal": "Anzeigen",
+    "hide": "Verbergen"
+  },
+  "values": {
+    "number": "Telefonnummer",
+    "username": "Benutzername",
+    "@username": "@Benutzername",
+    "channel": "Kanal",
+    "@channel": "@Kanal",
+    "mail": "E-Mail-Adresse",
+    "username|number": "Benutzername oder Telefonnummer",
+    "wallet": "Wallet-Adresse",
+    "link": "Link",
+    "card": "Kartennummer",
+    "wifi": "WLAN-Netz",
+    "secret": "Passwort",
+    "text": "Text"
+  },
+  "categories": {
+    "contacts": "Kontakte",
+    "messengers": "Messenger",
+    "social": "Soziale Netzwerke",
+    "video": "Video & Streaming",
+    "music": "Musik & Playlists",
+    "gaming": "Gaming",
+    "work": "Arbeit & Kreatives",
+    "shops": "Läden & Rabatte",
+    "payments": "Zahlungen & Support",
+    "crypto": "Krypto",
+    "learning": "Lernen & Hobbys",
+    "utility": "Codes & Passwörter"
+  },
+  "network": {
+    "number": "Telefon",
+    "email": "E-Mail",
+    "website": "Website / Link",
+    "youtubeplaylist": "YouTube-Playlist",
+    "spotifyplaylist": "Spotify-Playlist",
+    "soundcloudplaylist": "SoundCloud-Playlist",
+    "monobank": "monobank-Sammeldose",
+    "shopcard": "Kundenkarte",
+    "telegramchannel": "Telegram-Kanal",
+    "discordserver": "Discord-Server",
+    "wifi": "WLAN",
+    "password": "Passwort",
+    "note": "Text"
+  },
+  "settings": {
+    "tagline": "Teile deine Social-Media-Kontakte per QR-Code.",
+    "version": "Version {{version}}",
+    "language": "Sprache",
+    "theme": "Design",
+    "dark": "Dunkel",
+    "light": "Hell",
+    "github": "Auf GitHub ansehen",
+    "githubHint": "Quellcode der App",
+    "clear": "Daten löschen",
+    "clearHint": "Alle Kontakte entfernen",
+    "clearTitle": "Daten löschen?",
+    "clearText": "Alle deine Kontakte werden entfernt.",
+    "clearConfirm": "Löschen",
+    "random": "Mit Zufallsdaten füllen",
+    "debugOnly": "Nur in Debug-Builds",
+    "appearance": "Darstellung",
+    "appearanceHint": "Farbe und Stil der App",
+    "style": {
+      "material": "Material",
+      "glass": "Liquid Glass"
+    },
+    "accent": {
+      "purple": "Violett",
+      "blue": "Blau",
+      "teal": "Türkis",
+      "green": "Grün",
+      "orange": "Orange",
+      "rose": "Rosa"
+    },
+    "guide": "So funktioniert's",
+    "guideHint": "Die Willkommens-Screens erneut zeigen",
+    "tile": "Kachel in den Schnelleinstellungen",
+    "tileHint": "QShare mit einem Tipp aus der Leiste öffnen",
+    "build": "Build {{build}}"
+  },
+  "receiver": {
+    "title": "Geteilte Kontakte",
+    "newer": "Dieser Link stammt aus einer neueren QShare-Version. Öffne ihn in der neuesten App.",
+    "empty": "Dieser Link ist beschädigt oder unvollständig."
+  },
+  "account": {
+    "title": "Konto",
+    "hint": "Das sehen andere auf deiner Karte. Wird automatisch gespeichert.",
+    "name": "Name",
+    "namePh": "Anna Schmidt",
+    "age": "Alter",
+    "agePh": "28",
+    "role": "Beruf",
+    "rolePh": "UX-Designerin",
+    "company": "Firma",
+    "companyPh": "Studio Raum",
+    "city": "Stadt",
+    "cityPh": "Berlin",
+    "about": "Über mich",
+    "aboutPh": "Ein paar Worte über dich…",
+    "photo": "Foto ändern",
+    "addPhoto": "Foto hinzufügen",
+    "removePhoto": "Foto entfernen",
+    "yearsOld": "{{count}} J.",
+    "noName": "Dein Name",
+    "edit": "Bearbeiten",
+    "fill": "Erzähl von dir",
+    "fillHint": "Ein Foto, ein Name und ein paar Worte erwecken die Karte zum Leben.",
+    "banner": "Banner ändern",
+    "addBanner": "Banner hinzufügen",
+    "removeBanner": "Banner entfernen",
+    "preview": "Vorschau",
+    "editText": "Bearbeiten",
+    "markdownHint": "Markdown wird unterstützt",
+    "personal": "Persönlich",
+    "work": "Arbeit",
+    "livePreview": "So sehen dich andere"
+  },
+  "profiles": {
+    "personal": "Persönlich",
+    "payment": "Zahlung",
+    "add": "Profil hinzufügen",
+    "new": "Neues Profil",
+    "newProfile": "Leeres Profil",
+    "newProfileHint": "Eigene Netzwerke und Kontodaten",
+    "paymentHint": "Zahlungsnetzwerke, der Code öffnet sofort",
+    "edit": "Profil",
+    "delete": "Löschen",
+    "done": "Fertig",
+    "sure": "Profil löschen?",
+    "lastOne": "Das ist das einzige Profil, es kann nicht gelöscht werden"
+  },
+  "pinned": {
+    "title": "Angeheftete Kontakte",
+    "hint": "Ein eigener QR für jeden",
+    "empty": "Noch nichts hier",
+    "emptyHint": "Hefte einen Kontakt in „Meine Netzwerke“ an (die Nadel), und sein QR erscheint hier"
+  },
+  "history": {
+    "title": "Verlauf",
+    "empty": "Gescannte QR-Codes erscheinen hier",
+    "clear": "Verlauf löschen",
+    "clearTitle": "Verlauf löschen?",
+    "clearText": "Alle gescannten Codes werden gelöscht.",
+    "note": "Notiz: wo getroffen"
+  },
+  "contacts": {
+    "search": "Kontakte suchen",
+    "save": "Speichern",
+    "share": "Teilen",
+    "saved": "Gespeichert",
+    "toPhone": "Ins Telefonbuch",
+    "empty": "Noch keine Kontakte",
+    "emptyHint": "Code scannen und auf „Speichern“ tippen",
+    "remove": "Kontakt löschen",
+    "removeTitle": "Kontakt löschen?",
+    "removeText": "Er wird aus dieser App entfernt.",
+    "addTag": "Label",
+    "exportAll": "Alle exportieren",
+    "exported": "{{count}} Kontakte exportiert",
+    "byRecent": "Zuletzt",
+    "byName": "Nach Name",
+    "noneFound": "Niemand gefunden"
+  },
+  "lock": {
+    "title": "App-Sperre",
+    "onHint": "An",
+    "offHint": "Aus",
+    "change": "PIN ändern",
+    "changeHint": "Neue PIN festlegen",
+    "offTitle": "Sperre ausschalten?",
+    "offText": "Die Daten bleiben, nur ohne Verschlüsselung.",
+    "offConfirm": "Ausschalten",
+    "newPin": "PIN festlegen",
+    "confirmPin": "PIN wiederholen",
+    "confirm": "Einschalten",
+    "mismatch": "Die PINs stimmen nicht überein",
+    "enterPin": "PIN eingeben",
+    "wrong": "Falsche PIN",
+    "biometric": "Fingerabdruck / Gesichtserkennung"
+  },
+  "backup": {
+    "export": "Daten exportieren",
+    "exportHint": "Alles in eine Datei",
+    "import": "Daten importieren",
+    "importHint": "Aus einer exportierten Datei",
+    "replaceTitle": "Daten ersetzen?",
+    "replaceText": "Die jetzigen Daten werden durch die Datei ersetzt.",
+    "replace": "Ersetzen",
+    "failed": "Das hat nicht geklappt"
+  },
+  "onboarding": {
+    "skip": "Überspringen",
+    "start": "Loslegen",
+    "welcome": {
+      "title": "Willkommen bei QShare",
+      "text": "Ein QR-Code statt Nummern und Benutzernamen abzutippen. Alles, was du teilst, lebt direkt hier."
+    },
+    "language": {
+      "title": "Sprache wählen",
+      "text": "Du kannst sie jederzeit in den Einstellungen ändern."
+    },
+    "theme": {
+      "title": "Mach es dir passend",
+      "text": "Hell oder dunkel, und eine Akzentfarbe - ganz nach deinem Geschmack."
+    },
+    "tour": {
+      "title": "Vier Tabs unten",
+      "text": "Start — dein QR und die angehefteten Netzwerke. Kontakte — alle Gespeicherten. Konto — dein Profil und deine Netzwerke. Einstellungen — Sprache, Design, Schutz."
+    },
+    "account": {
+      "title": "Profil einrichten",
+      "text": "Im Tab „Konto“ trägst du Name, Foto und Netzwerke ein - alles landet in deinem QR-Code."
+    },
+    "network": {
+      "title": "Erstes Netzwerk hinzufügen",
+      "text": "Im Tab „Konto“ unter „Meine Netzwerke“ unten rechts auf „+“ tippen, ein Netzwerk aus der Liste wählen und deinen Namen eintragen — es landet sofort in deinem QR-Code.",
+      "hint": "Füge mindestens ein Netzwerk hinzu, um fortzufahren.",
+      "done": "Super — dein QR-Code funktioniert jetzt."
+    },
+    "share": {
+      "title": "Zeig deinen QR-Code",
+      "text": "Im Tab „Teilen“ findest du immer deinen aktuellen Code. Einfach scannen lassen, fertig."
+    },
+    "scan": {
+      "title": "Codes anderer scannen",
+      "text": "Der Tab „Scannen“ ist gleich daneben. Kamera draufhalten, der Kontakt speichert sich von selbst."
+    },
+    "contacts": {
+      "title": "Kontakte speichern sich selbst",
+      "text": "Jeder gescannte Code erscheint hier, im Tab „Kontakte“ unten."
+    },
+    "security": {
+      "title": "App sperren",
+      "text": "Ein PIN-Code und, wo vorhanden, ein Fingerabdruck - damit deine Kontakte dir gehören.",
+      "hint": "Optional. Später jederzeit in den Einstellungen einrichtbar.",
+      "setPin": "PIN-Code festlegen"
+    },
+    "shops": {
+      "title": "Kundenkarten",
+      "text": "Kaufland-, REWE- oder Lidl-Karte hinzufügen, und die App zeigt den Strichcode für die Kasse. Diese Karten bleiben bei Ihnen: Sie landen nie im geteilten Code."
+    }
+  },
+  "update": {
+    "title": "Updates",
+    "checkHint": "Nachsehen, ob eine neue Version da ist",
+    "checking": "Ich sehe nach…",
+    "upToDate": "Sie haben die neueste Version",
+    "unreachable": "Die Seite antwortete nicht, oder die Signatur passte nicht",
+    "found": "Version {{version}} ist da",
+    "download": "Herunterladen",
+    "install": "Installieren",
+    "downloadFailed": "Herunterladen ging nicht",
+    "installFailed": "Installieren ging nicht",
+    "installCancelled": "Installation abgebrochen",
+    "allowInstall": "Erlauben Sie in den Systemeinstellungen das Installieren und drücken Sie noch einmal",
+    "subscribe": "Über Updates Bescheid sagen",
+    "subscribeOn": "Sehe zweimal am Tag im Hintergrund nach",
+    "subscribeOff": "Aus",
+    "notifyTitle": "QShare {version} ist da",
+    "notifyText": "Öffnen Sie die App, um es zu installieren"
+  }
+}

@@ -1,0 +1,12 @@
+# Code shared by the website (as WASM) and, later, by native code of the app.
+# A workspace of its own: src-tauri keeps its lock file and build folder
+[workspace]
+members = ["qshare-core", "qshare-wasm"]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "debuginfo"

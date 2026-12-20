@@ -1,0 +1,52 @@
+{
+  "name": "qshare",
+  "private": true,
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "test:protocol": "esbuild scripts/test-protocol.ts --bundle --platform=node --alias:@=./src --loader:.css=empty --jsx=automatic --format=esm --log-level=error | node --input-type=module",
+    "build:wasm": "sh scripts/build-wasm.sh",
+    "sign:update": "node scripts/sign-update.mjs",
+    "env": "node scripts/apply-env.mjs",
+    "predev": "node scripts/apply-env.mjs",
+    "prebuild": "node scripts/apply-env.mjs"
+  },
+  "dependencies": {
+    "@material-symbols/font-400": "^0.51.0",
+    "@material/web": "^2.4.1",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-barcode-scanner": "^2.4.2",
+    "@tauri-apps/plugin-biometric": "^2.5.0",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-store": "^2.4.1",
+    "html-to-image": "^1.11.13",
+    "i18next": "^27.2.12",
+    "lz-string": "^1.5.0",
+    "material-react": "file:./material-react",
+    "qr-code-styling": "^1.9.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-i18next": "^18.0.3",
+    "react-markdown": "^10.1.0",
+    "zxing-wasm": "^3.1.9"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@tailwindcss/postcss": "^4.1.16",
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^4.6.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.0.4",
+    "vite-plugin-svgr": "^4.5.0"
+  }
+}

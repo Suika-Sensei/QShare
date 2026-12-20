@@ -1,0 +1,9 @@
+.theme-selector-button {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+body.dark .theme-selector-button {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-primary);
+}

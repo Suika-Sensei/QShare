@@ -1,0 +1,21 @@
+[package]
+name = "tauri-plugin-qshare-ble"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77.2"
+description = "Hands the QShare card to a phone nearby, over Bluetooth LE"
+license = "MIT"
+build = "build.rs"
+links = "tauri-plugin-qshare-ble"
+
+[lib]
+name = "tauri_plugin_qshare_ble"
+path = "src/lib.rs"
+
+[dependencies]
+tauri = { version = "2", default-features = false }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[build-dependencies]
+tauri-plugin = { version = "2.4", features = ["build"] }

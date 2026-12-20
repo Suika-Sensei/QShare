@@ -1,0 +1,26 @@
+/*
+ * The icon fonts come with the app: without a network the CDN copies of
+ * material-react would leave words ("share", "history") instead of icons.
+ * Declared after those of the library, so these are the ones used
+ */
+@font-face {
+  font-family: "Material Symbols Rounded";
+  font-style: normal;
+  font-weight: 100 700;
+  src: url("@material-symbols/font-400/material-symbols-rounded.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  font-weight: 100 700;
+  src: url("@material-symbols/font-400/material-symbols-outlined.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Material Symbols Sharp";
+  font-style: normal;
+  font-weight: 100 700;
+  src: url("@material-symbols/font-400/material-symbols-sharp.woff2")
+    format("woff2");
+}

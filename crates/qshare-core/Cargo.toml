@@ -1,0 +1,10 @@
+[package]
+name = "qshare-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "The QShare protocol of QR codes"
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"

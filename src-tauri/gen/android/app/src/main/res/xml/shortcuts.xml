@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long press on the launcher icon. Each one can also be dragged onto the
+     home screen as an icon of its own -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="share"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_share"
+        android:shortcutShortLabel="@string/shortcut_share_short"
+        android:shortcutLongLabel="@string/shortcut_share_long">
+        <intent
+            android:action="Suika_Sensei.qshare.action.SHARE"
+            android:targetPackage="Suika_Sensei.qshare"
+            android:targetClass="Suika_Sensei.qshare.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="scan"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scan"
+        android:shortcutShortLabel="@string/shortcut_scan_short"
+        android:shortcutLongLabel="@string/shortcut_scan_long">
+        <intent
+            android:action="Suika_Sensei.qshare.action.SCAN"
+            android:targetPackage="Suika_Sensei.qshare"
+            android:targetClass="Suika_Sensei.qshare.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="contacts"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_contacts"
+        android:shortcutShortLabel="@string/shortcut_contacts_short"
+        android:shortcutLongLabel="@string/shortcut_contacts_long">
+        <intent
+            android:action="Suika_Sensei.qshare.action.CONTACTS"
+            android:targetPackage="Suika_Sensei.qshare"
+            android:targetClass="Suika_Sensei.qshare.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

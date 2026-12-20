@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_label">QShare</string>
+    <string name="shortcut_share_short">Мій QR</string>
+    <string name="shortcut_share_long">Показати мій QR-код</string>
+    <string name="shortcut_scan_short">Сканувати</string>
+    <string name="shortcut_scan_long">Відсканувати чужий код</string>
+    <string name="shortcut_contacts_short">Контакти</string>
+    <string name="shortcut_contacts_long">Збережені контакти</string>
+</resources>
