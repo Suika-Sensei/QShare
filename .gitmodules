@@ -1,0 +1,3 @@
+[submodule "material-react"]
+	path = material-react
+	url = https://github.com/Suika-Sensei/material-react.git

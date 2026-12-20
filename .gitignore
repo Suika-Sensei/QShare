@@ -45,7 +45,6 @@ src-tauri/plugins/*/android/local.properties
 Thumbs.db
 
 
-material-react/
 CLAUDE.md
 # the private half of the update signing key
 update-key.pem
