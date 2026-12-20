@@ -14,8 +14,8 @@
 - [x] Web page that shows all contacts: `src/web/Receiver.tsx`, opened by a
       link like `HTTPS://<site>/<data>` or `https://<site>/#<data>`. Still to do:
       host the built site (`npm run build`, `dist/`) with a fallback to
-      `index.html` for any path (`wrangler.jsonc` does that for Cloudflare
-      Workers), then set `VITE_SHARE_URL` (see `.env.example`) so QR codes
+      `index.html` for any path (`public/_redirects` covers Cloudflare Pages
+      and Netlify), then set `VITE_SHARE_URL` (see `.env.example`) so QR codes
       become links.
 
 ## BLE: exchange contacts when two phones are close

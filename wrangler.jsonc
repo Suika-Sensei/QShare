@@ -1,13 +1,14 @@
 {
-  // Сайт як Worker, що роздає лише статику: коду воркера немає, тому "main"
-  // не потрібен. Збірка (`npm run build`) кладе все в dist/.
+  // Сайт на Cloudflare Pages. Збірка (`npm run build`) кладе все в dist/.
+  // Маршрути SPA тримаються на public/_redirects: будь-який шлях віддає
+  // index.html, а далі застосунок у браузері сам розбирає "/s/..." і "#дані".
+  //
+  // Якщо колись повернемось на Workers, замість pages_build_output_dir тут
+  // має бути "assets": { "directory": "./dist", "not_found_handling":
+  // "single-page-application" }, а _redirects доведеться прибрати: Workers
+  // читає цей файл і відхиляє перезапис "/* /index.html 200" як цикл.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "qshare",
   "compatibility_date": "2026-12-20",
-  "assets": {
-    "directory": "./dist",
-    // Усі шляхи віддають index.html: маршрути (/s/..., #дані) розбирає сам
-    // застосунок у браузері. Для Pages те саме робить public/_redirects
-    "not_found_handling": "single-page-application"
-  }
+  "pages_build_output_dir": "./dist"
 }
